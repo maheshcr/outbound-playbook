@@ -1,0 +1,30 @@
+{
+  "name": "@mahesh/outbound-playbook-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that turns the -1→0 outbound playbook into an AI-powered campaign co-pilot",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": {
+    "outbound-playbook": "dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "author": "Mahesh",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "sql.js": "^1.11.0",
+    "yaml": "^2.7.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
